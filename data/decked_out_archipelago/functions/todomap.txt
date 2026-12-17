@@ -1,0 +1,115 @@
++ New change
+~ Subject to removal or further change
+
+Done:
+- Fixed an issue where certain artifact hoppers in Level 1 would not generate 3 clank
+- Made it possible to obtain magenta candles in the dungeon
+- Riding the minecart broadcasts "   → Run started"
+- " ←   [Check Name]" is broadcast when checks are completed:
+  - All 80 Frost Ember checks per 1 (occurs in the artifact relinquishing area)
+    - All 8 Frost Ember checks per 10
+  - All 80 Coin & Crown checks per Coin (occurs at Exit of Supreme Victory)
+    - All 20 Coin & Crown checks per Crown
+  - All Common, Uncommon, Rare, and Tome Ember Shop checks (occurs on card/tome purchase)
+    - All Legendary Ember Shop checks (occurs on all 4 ingredients correctly inserted)
+    - All Crown Shop checks (occurs on purchase)
+  - All Difficulty Objective "obtain" checks (occurs on obtaining artifact)
+    - All Difficulty Objective "beat a run" checks (occurs at Exit of Supreme Victory)
+  + All Roomsanity checks in all levels (occurs in cube regions covering either the entire room, or entrances to the room)
+  ~ These broadcasts track check completion for you during a run, because runs are time sensitive
+  ~ Broadcasts are only sent once; completed checks are not re-sent
+- Archipelago logo replaces the dollar sign when typed: "$"
+- Check trackers
+  - Unchecked Common, Uncommon, Rare, and Tome Ember Shop checks have a "[ $ ]" on their sign
+  - Unchecked Legendary Ember Shop checks have an AP logo above them
+  - Unchecked Difficulty Objective checks have "[ $ ]" or "[ $ $ ]" on their sign
+  + Each level entrance shows 1 unchecked Roomsanity check in that level (1, 2lava, 2cave, 3, 3A, 4fd, and 4bm)
+  ~ In progress Lobby Tracker, currently displaying static numbers on remaining checks in each category
+- Checks can be enabled according to options selected. To disable a type of check, all checks must be disabled.
+  - Checks with multiple options can be toggled (Frost Ember [Per 1/10], Coin & Crown [Per Coin/Crown], Easter Eggs logic difficulty)
+- Ability to turn on "Lowest Card Unchecked", which forces the Ember Shop to pick the lowest unchecked check.
++ Enemies have a random chance to be randomly dispersed at the start of each run
+  + Stingray now have unique names; Changed to Stingray, Numbfish, Stingaree, and Whipray
+  - Each entity has its own set of dispersal spots, for balance
+  - Some entity groups are dispersed at the same time
+  - The system can be found Southwest of Level 1, above the shop
+  ~ The current chances each entity group has for dispersal are:
+    - Laser Beams!: 1/5
+    - Lasagna: 1/5
+    - Mr. Poopy Head: 1/4
+    - Hot Breath & Stumbles: 1/5
+    - Sir Fluffykins & Skadoodles: 1/4
+    - Nugget & "big butts and I cannot lie": 1/4
+    - Snausages: 2/5
+    - One Eyed Willie: 1/3
+    - Pain, Panic, & Pancakes: 3/5
+    - Angry Brain, Bubble, & Tube Coral: 2/5
+    - Super Angry Fire Coral: 1/4
+    - Angry Horn Coral 3/8
+    - Angry Kelp 2/7
+    - Cod, Salmon, & Tropical Fish: 1/2, but never two games in a row
+    - Stringray, Numbfish, Stingaree, & Whipray: 1/2
+    - Inky & Blinky: 1/3
+    - Pinky: 1/2
++ Fixed parts of the dungeon
+  - Fixed a gap in the Eastern boundary between the Mushroom and Central/Lava zones in Level 2
+  - Filled in various unescapable pits
+  - Treasure and frost embers now correctly dispense in the throne room in Level 3A
+
+Todo:
+  - Shop items appear to be falling through? At least Crown Shop is.
+  - Check berries :)
+    - /execute in minecraft:overworld run tp @s -520.22 58.20 1957.26 -15465.86 15.87
+18- Place TangoCam in the O of "Decked Out"
+19- Update to Expansion Pack 2.1
+  - Ingame broadcast of completed checks:
+15  - POI checks (usually berries)
+    - Secret POI checks (yknow)
+4-5 - Easter Eggs & D.E.E.P.F.R.O.S.T
+13  - Legendary Ingredients
+16  - Artifakes
+  - Enable L3, L3A, or L3+L3A
+3 - Specify goal condition
+3   - Progress to goal at highest point in citadel
+      - Some notification of subgoal completion (not in chat)
+    - Easter Egg goal
+  - Waiting room & lobby (citadel) checks
+  + Known Roomsanity issue:
+    - Roomsanity uses advancement triggers. Advancements are not checked every tick.
+    - There is a decent chance you can run in & through rooms without sending the check.
+    - This happens often with small rooms (Sealed Vaults in Level 1)
+    - Or rooms with small entrance triggers (Icy Forest on Level 1 has 6 small entrance triggers)
+  + There may now be two ways to obtain magenta dye in the dungeon
+    - I could not find the intended magenta dye ingredient location -2hr
+12+ Keep track of chat lines in a run; when this is near max (100), notify the player to pause & send checks before continuing
+  - Check trackers
+10  - Frost Ember checks in the Lobby Tracker
+11  - Coin & Crown checks in the Lobby Tracker
+    - Additional number for Ember/Crown Shop checks remaining in the Lobby Tracker
+    - Difficulty Objective checks remaining in the Lobby Tracker
+  - I think a ravager escaped its zone in L2 during roomsanity? Check with unaltered map.
+14- Ability to turn on "Legendary Ingredients Once"
+    - When entering the Forge with new ingredients, those ingredients will be waiting for you next time you enter the forge
+17- Ability to turn on "Force unobtained Artifakes & Bomb/Master Key"
+    - When you have unchecked checks involving unobtained artifakes or checks involving the Bomb or Master Key,
+    - AND those checks are in logic, you have increased odds of rolling a compass containing that artifact
+    - Artifact hoppers would prefer giving these artifacts, if available at that hopper
+  - Spend some time compiling all credits to be placed somewhere in the lobby. To my knowledge:
+    - Decked Out 2
+      - TangoTek
+    - Decked Out 2 Expansion Pack
+      - rindouuu on CurseForge
+      - Licoman256 on CurseForge
+    - apworld data & hooks, Minecraft datapack
+      - empathy.mp3 on Discord
+      - piZzaMizzA2004 on Discord
+    - Unsure on where to draw the line on crediting additional builds by Grian/Pearl/Bdubs, card artists, mod devs, etc...
+9 - Halloween Pumpkin check? Halloween Pumpkins no longer spawn but the mechanisms for submitting pumpkins still exists
+  - Eat pancake check?
+8 - L2 Cave Entrance water secret check
+  - Pebble check?
+7 - Fix Bomb spawning
+  - Level 4 regions (see init.mcfunction L4 Roomsanity for regions)
+    - Check all region entrance requirements
+6 - Hideout entrance has limited nuggets (Gateway bombs, too)
+  - Review this: https://docs.google.com/spreadsheets/d/e/2PACX-1vQrXRcKhaXrVDsUs9rcnfCSTC3K-9Q_D8Cidl4IP4rUcPeiSSNxU2fv7eHce4F_EXHZM7RJCTcSbS_b/pubhtml#gid=395931894

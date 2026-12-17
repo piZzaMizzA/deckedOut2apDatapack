@@ -1,0 +1,44 @@
+Done:
+- Frost Ember locations option can now be set to "Per 10 frost embers" (In addition to Per 1)
+- Coin & Crown locations option can now be set to "Per Crown" (In addition to Per Coin)
+
+Todo:
+  - Victory options
+    - Specify how many Frost Embers and Crowns must be obtained in a single run to qualify for victory (in addition to other victory option)
+      - 0-80 Frost Embers
+      - 0-20 Crowns
+    - Specify how many legendary cards must be crafted before victory TIDI
+    - Specify how many victory macguffins are needed
+      - Usually, Victory Tomes are macguffins.
+      - If 9+ macguffins are needed, the first 9 macguffins are D.E.E.P.F.R.O.S.T. items:
+        - Dirt
+        - Ender Chest
+        - Egg
+        - Potato
+        - Fire Charge
+        - Respawn Anchor
+        - Orange Dye
+        - Snowball
+        - Torch
+    - Find all of the Easter Eggs to Unlock the Burning Dark TIDI
+      - You must replace the blocks in the lobby, like the "Visit & Place" logic option
+    - Complete a Deepfrost Difficulty Run
+    - Blow Up the Gateway with The Bomb
+      - Enter The Hideout
+  - Implement new Frost Ember locations option choices
+  - Implement new Coin & Crown locations option choices
+  - Add & Implement new Easter Eggs locations
+    See init.mcfunction
+  - Add & Implement new Roomsanity locations
+    See init.mcfunction & in_1_ec_ab.mcfunction
+  - Add & Implement new Legendary Ingredients locations
+  - Add new dungeon POI checks (snow tunnel on level 1, hidden berries on level 4, FD -> BD parkour card)
+  - Verify all implemented map checks & logic match with the apworld
+  - poptracker in addition to ingame trackers?
+  - The current AI disclosure:
+    - Consulted/Minimal, based on:
+      - Asking Google Gemini or ChatGPT about how to make a datapack & how to do simple operations
+      - Generating 140 "execute if ... if ... [if ...] run scoreboard" commands (from a template) for Coin & Crown checks
+  - Verify all location names
+  - Clean up comments in apworld and datapack
+  - More Roomsanity, eg. Shop, Lobby

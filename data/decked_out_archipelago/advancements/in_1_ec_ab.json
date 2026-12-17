@@ -1,0 +1,59 @@
+{
+    "criteria": {
+        "campfire": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -625,
+                                "max": -615
+                            },
+                            "y": {
+                                "min": 45,
+                                "max": 51
+                            },
+                            "z": {
+                                "min": 2021,
+                                "max": 2025
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "pondtrap": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -617,
+                                "max": -612
+                            },
+                            "y": {
+                                "min": 45,
+                                "max": 49
+                            },
+                            "z": {
+                                "min": 2031,
+                                "max": 2037
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "requirements": [
+        [
+            "campfire",
+            "pondtrap"
+        ]
+    ],
+    "rewards": {
+        "function": "decked_out_archipelago:adv/in_1_ec_ab"
+    }
+}

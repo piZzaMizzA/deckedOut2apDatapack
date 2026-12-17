@@ -1,0 +1,30 @@
+{
+    "criteria": {
+        "requirement": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -643,
+                                "max": -632
+                            },
+                            "y": {
+                                "min": -14,
+                                "max": -2
+                            },
+                            "z": {
+                                "min": 1970,
+                                "max": 1991
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "decked_out_archipelago:adv/in_artifactdepo"
+    }
+}

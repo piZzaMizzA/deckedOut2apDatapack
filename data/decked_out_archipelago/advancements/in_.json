@@ -1,0 +1,59 @@
+{
+    "criteria": {
+        "requirement": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -10,
+                                "max": -8
+                            },
+                            "y": {
+                                "min": -14,
+                                "max": -3
+                            },
+                            "z": {
+                                "min": 10,
+                                "max": 20
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "requirement2": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -10,
+                                "max": -8
+                            },
+                            "y": {
+                                "min": -14,
+                                "max": -3
+                            },
+                            "z": {
+                                "min": 10,
+                                "max": 20
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "requirements": [
+        [
+            "requirement",
+            "requirement2"
+        ]
+    ],
+    "rewards": {
+        "function": "decked_out_archipelago:adv/in_"
+    }
+}

@@ -1,0 +1,2 @@
+execute if score #rm_1_ec_dp doap matches 0 run tellraw @a [{"text":" ←   ","color":"#EE00EE"},{"text":"L1 - Entrance Caves - Dripstone Parkour","color":"#d9a07d","bold":true}]
+execute if score #rm_1_ec_dp doap matches 0 run scoreboard players set #rm_1_ec_dp doap 1

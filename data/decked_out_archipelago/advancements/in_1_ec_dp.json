@@ -1,0 +1,83 @@
+{
+    "criteria": {
+        "intersection": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -607,
+                                "max": -600
+                            },
+                            "y": {
+                                "min": 46,
+                                "max": 53
+                            },
+                            "z": {
+                                "min": 1975,
+                                "max": 1981
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "atrium": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -607,
+                                "max": -600
+                            },
+                            "y": {
+                                "min": 46,
+                                "max": 52
+                            },
+                            "z": {
+                                "min": 1996,
+                                "max": 2001
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "campfire": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -616,
+                                "max": -610
+                            },
+                            "y": {
+                                "min": 47,
+                                "max": 50
+                            },
+                            "z": {
+                                "min": 1990,
+                                "max": 1995
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "requirements": [
+        [
+            "intersection",
+            "atrium",
+            "campfire"
+        ]
+    ],
+    "rewards": {
+        "function": "decked_out_archipelago:adv/in_1_ec_dp"
+    }
+}

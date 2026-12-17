@@ -1,0 +1,59 @@
+{
+    "criteria": {
+        "entrancemaze": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -613,
+                                "max": -600
+                            },
+                            "y": {
+                                "min": 46,
+                                "max": 52
+                            },
+                            "z": {
+                                "min": 1957,
+                                "max": 1969
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "intersection": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -604,
+                                "max": -596
+                            },
+                            "y": {
+                                "min": 46,
+                                "max": 54
+                            },
+                            "z": {
+                                "min": 1966,
+                                "max": 1970
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "requirements": [
+        [
+            "entrancemaze",
+            "intersection"
+        ]
+    ],
+    "rewards": {
+        "function": "decked_out_archipelago:adv/in_1_ec_wp"
+    }
+}

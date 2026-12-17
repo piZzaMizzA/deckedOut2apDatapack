@@ -1,0 +1,35 @@
+{
+    "criteria": {
+        "requirement": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -537,
+                                "max": -526
+                            },
+                            "y": {
+                                "min": 18,
+                                "max": 25
+                            },
+                            "z": {
+                                "min": 1991,
+                                "max": 2009
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "requirements": [
+        [
+            "requirement"
+        ]
+    ],
+    "rewards": {
+        "function": "decked_out_archipelago:adv/in_2_cc_soa"
+    }
+}

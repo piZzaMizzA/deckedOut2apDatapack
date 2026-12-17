@@ -1,0 +1,131 @@
+{
+    "criteria": {
+        "requirement": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -595,
+                                "max": -592
+                            },
+                            "y": {
+                                "min": -2,
+                                "max": 7
+                            },
+                            "z": {
+                                "min": 1910,
+                                "max": 1919
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "requirement2": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -598,
+                                "max": -590
+                            },
+                            "y": {
+                                "min": -7,
+                                "max": -2
+                            },
+                            "z": {
+                                "min": 1916,
+                                "max": 1927
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "requirement3": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -606,
+                                "max": -588
+                            },
+                            "y": {
+                                "min": -11,
+                                "max": -2
+                            },
+                            "z": {
+                                "min": 1923,
+                                "max": 1928
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "requirement4": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -604,
+                                "max": -603
+                            },
+                            "y": {
+                                "min": -12,
+                                "max": -11
+                            },
+                            "z": {
+                                "min": 1923,
+                                "max": 1926
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "requirement5": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -610,
+                                "max": -604
+                            },
+                            "y": {
+                                "min": -17,
+                                "max": -11
+                            },
+                            "z": {
+                                "min": 1923,
+                                "max": 1926
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "requirements": [
+        [
+            "requirement",
+            "requirement2",
+            "requirement3",
+            "requirement4",
+            "requirement5"
+        ]
+    ],
+    "rewards": {
+        "function": "decked_out_archipelago:adv/in_3_wos"
+    }
+}

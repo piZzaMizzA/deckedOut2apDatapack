@@ -1,0 +1,59 @@
+{
+    "criteria": {
+        "requirement": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -524,
+                                "max": -518
+                            },
+                            "y": {
+                                "min": 37,
+                                "max": 42
+                            },
+                            "z": {
+                                "min": 1978,
+                                "max": 1982
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "requirement2": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -538,
+                                "max": -533
+                            },
+                            "y": {
+                                "min": 37,
+                                "max": 44
+                            },
+                            "z": {
+                                "min": 1977,
+                                "max": 2008
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "requirements": [
+        [
+            "requirement",
+            "requirement2"
+        ]
+    ],
+    "rewards": {
+        "function": "decked_out_archipelago:adv/in_1_lc_dr"
+    }
+}

@@ -1,0 +1,155 @@
+{
+    "criteria": {
+        "requirement": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -522,
+                                "max": -506
+                            },
+                            "y": {
+                                "min": 18,
+                                "max": 26
+                            },
+                            "z": {
+                                "min": 1971,
+                                "max": 1984
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "requirement2": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -530,
+                                "max": -519
+                            },
+                            "y": {
+                                "min": 18,
+                                "max": 22
+                            },
+                            "z": {
+                                "min": 1980,
+                                "max": 1991
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "requirement3": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -527,
+                                "max": -507
+                            },
+                            "y": {
+                                "min": 14,
+                                "max": 18
+                            },
+                            "z": {
+                                "min": 1969,
+                                "max": 1990
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "requirement4": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -526,
+                                "max": -515
+                            },
+                            "y": {
+                                "min": 14,
+                                "max": 22
+                            },
+                            "z": {
+                                "min": 1990,
+                                "max": 1993
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "requirement5": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -526,
+                                "max": -521
+                            },
+                            "y": {
+                                "min": 18,
+                                "max": 22
+                            },
+                            "z": {
+                                "min": 1993,
+                                "max": 1994
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "requirement6": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -529,
+                                "max": -525
+                            },
+                            "y": {
+                                "min": 14,
+                                "max": 24
+                            },
+                            "z": {
+                                "min": 1978,
+                                "max": 1986
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "requirements": [
+        [
+            "requirement",
+            "requirement2",
+            "requirement3",
+            "requirement4",
+            "requirement5",
+            "requirement6"
+        ]
+    ],
+    "rewards": {
+        "function": "decked_out_archipelago:adv/in_2_cc_br"
+    }
+}

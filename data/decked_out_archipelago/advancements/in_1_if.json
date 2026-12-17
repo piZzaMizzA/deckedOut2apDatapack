@@ -1,0 +1,131 @@
+{
+    "criteria": {
+        "rockroomirbyriver": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -593,
+                                "max": -583
+                            },
+                            "y": {
+                                "min": 45,
+                                "max": 52
+                            },
+                            "z": {
+                                "min": 2002,
+                                "max": 2007
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "icyriverbyland": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -572,
+                                "max": -566
+                            },
+                            "y": {
+                                "min": 49,
+                                "max": 54
+                            },
+                            "z": {
+                                "min": 2004,
+                                "max": 2009
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "crypthall": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -575,
+                                "max": -571
+                            },
+                            "y": {
+                                "min": 48,
+                                "max": 52
+                            },
+                            "z": {
+                                "min": 1986,
+                                "max": 1996
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "tntbyriver": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -583,
+                                "max": -578
+                            },
+                            "y": {
+                                "min": 45,
+                                "max": 50
+                            },
+                            "z": {
+                                "min": 1977,
+                                "max": 1981
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "tntbyland": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -577,
+                                "max": -570
+                            },
+                            "y": {
+                                "min": 48,
+                                "max": 52
+                            },
+                            "z": {
+                                "min": 1975,
+                                "max": 1980
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "requirements": [
+        [
+            "rockroomirbyriver",
+            "icyriverbyland",
+            "crypthall",
+            "tntbyland",
+            "tntbyriver"
+        ]
+    ],
+    "rewards": {
+        "function": "decked_out_archipelago:adv/in_1_if"
+    }
+}

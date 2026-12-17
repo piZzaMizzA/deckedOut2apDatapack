@@ -1,0 +1,107 @@
+{
+    "criteria": {
+        "trees": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -582,
+                                "max": -571
+                            },
+                            "y": {
+                                "min": 46,
+                                "max": 53
+                            },
+                            "z": {
+                                "min": 1970,
+                                "max": 1976
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "maze": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -589,
+                                "max": -583
+                            },
+                            "y": {
+                                "min": 48,
+                                "max": 50
+                            },
+                            "z": {
+                                "min": 1958,
+                                "max": 1962
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "dripstone": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -574,
+                                "max": -567
+                            },
+                            "y": {
+                                "min": 49,
+                                "max": 59
+                            },
+                            "z": {
+                                "min": 1946,
+                                "max": 1951
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "overpass": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -572,
+                                "max": -567
+                            },
+                            "y": {
+                                "min": 48,
+                                "max": 57
+                            },
+                            "z": {
+                                "min": 1954,
+                                "max": 1975
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "requirements": [
+        [
+            "trees",
+            "overpass",
+            "dripstone",
+            "maze"
+        ]
+    ],
+    "rewards": {
+        "function": "decked_out_archipelago:adv/in_1_swc_dc"
+    }
+}

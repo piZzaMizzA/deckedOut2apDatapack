@@ -1,0 +1,35 @@
+{
+    "criteria": {
+        "requirement": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -544,
+                                "max": -539
+                            },
+                            "y": {
+                                "min": 40,
+                                "max": 46
+                            },
+                            "z": {
+                                "min": 1978,
+                                "max": 1984
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "requirements": [
+        [
+            "requirement"
+        ]
+    ],
+    "rewards": {
+        "function": "decked_out_archipelago:adv/in_1_lc_sv"
+    }
+}

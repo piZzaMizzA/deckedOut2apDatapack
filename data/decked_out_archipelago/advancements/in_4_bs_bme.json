@@ -1,0 +1,59 @@
+{
+    "criteria": {
+        "requirement": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -645,
+                                "max": -638.5
+                            },
+                            "y": {
+                                "min": -48,
+                                "max": -42
+                            },
+                            "z": {
+                                "min": 1902.5,
+                                "max": 1906.5
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "requirement2": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -642.5,
+                                "max": -638.5
+                            },
+                            "y": {
+                                "min": -48,
+                                "max": -42
+                            },
+                            "z": {
+                                "min": 1906.5,
+                                "max": 1909
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "requirements": [
+        [
+            "requirement",
+            "requirement2"
+        ]
+    ],
+    "rewards": {
+        "function": "decked_out_archipelago:adv/in_4_bs_bme"
+    }
+}

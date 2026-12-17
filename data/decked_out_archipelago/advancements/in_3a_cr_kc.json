@@ -1,0 +1,107 @@
+{
+    "criteria": {
+        "requirement": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -583,
+                                "max": -577
+                            },
+                            "y": {
+                                "min": -25,
+                                "max": -19
+                            },
+                            "z": {
+                                "min": 2024,
+                                "max": 2032
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "requirement2": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -586,
+                                "max": -579
+                            },
+                            "y": {
+                                "min": -20,
+                                "max": -13
+                            },
+                            "z": {
+                                "min": 2023,
+                                "max": 2030
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "requirement3": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -588,
+                                "max": -579
+                            },
+                            "y": {
+                                "min": -17,
+                                "max": -11
+                            },
+                            "z": {
+                                "min": 2030,
+                                "max": 2047
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "requirement4": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -586,
+                                "max": -572
+                            },
+                            "y": {
+                                "min": -18,
+                                "max": -10
+                            },
+                            "z": {
+                                "min": 2047,
+                                "max": 2056
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "requirements": [
+        [
+            "requirement",
+            "requirement2",
+            "requirement3",
+            "requirement4"
+        ]
+    ],
+    "rewards": {
+        "function": "decked_out_archipelago:adv/in_3a_cr_kc"
+    }
+}

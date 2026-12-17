@@ -1,0 +1,5 @@
+function decked_out_archipelago:shop_common_reset
+function decked_out_archipelago:shop_uncommon_reset
+function decked_out_archipelago:shop_rare_reset
+function decked_out_archipelago:shop_tome_reset
+function decked_out_archipelago:shop_legendary_reset

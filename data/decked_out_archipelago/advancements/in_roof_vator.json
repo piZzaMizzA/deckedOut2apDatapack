@@ -1,0 +1,59 @@
+{
+    "criteria": {
+        "requirement": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -524,
+                                "max": -523
+                            },
+                            "y": {
+                                "min": 126,
+                                "max": 264
+                            },
+                            "z": {
+                                "min": 1998,
+                                "max": 1999
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "requirement2": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -548,
+                                "max": -499
+                            },
+                            "y": {
+                                "min": 264,
+                                "max": 271
+                            },
+                            "z": {
+                                "min": 1974,
+                                "max": 2023
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "requirements": [
+        [
+            "requirement",
+            "requirement2"
+        ]
+    ],
+    "rewards": {
+        "function": "decked_out_archipelago:adv/in_roof_vator"
+    }
+}

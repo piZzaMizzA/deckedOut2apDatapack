@@ -1,0 +1,227 @@
+{
+    "criteria": {
+        "sideentrance": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -613,
+                                "max": -599
+                            },
+                            "y": {
+                                "min": -18,
+                                "max": -10
+                            },
+                            "z": {
+                                "min": 1883,
+                                "max": 1889
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "sideentrancealcove": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -614,
+                                "max": -604
+                            },
+                            "y": {
+                                "min": -17,
+                                "max": -11
+                            },
+                            "z": {
+                                "min": 1889,
+                                "max": 1891
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "sideentranceabove": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -604,
+                                "max": -601
+                            },
+                            "y": {
+                                "min": -13,
+                                "max": -12
+                            },
+                            "z": {
+                                "min": 1889,
+                                "max": 1890
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "llcart": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -601.5,
+                                "max": -598
+                            },
+                            "y": {
+                                "min": -17,
+                                "max": -2
+                            },
+                            "z": {
+                                "min": 1886.5,
+                                "max": 1900
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "mainrightvert": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -599,
+                                "max": -598
+                            },
+                            "y": {
+                                "min": -17,
+                                "max": -1
+                            },
+                            "z": {
+                                "min": 1900,
+                                "max": 1902
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "mainleftvert": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -600,
+                                "max": -598
+                            },
+                            "y": {
+                                "min": -17,
+                                "max": -1
+                            },
+                            "z": {
+                                "min": 1907,
+                                "max": 1916
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "fireentrancealcove": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -602,
+                                "max": -598
+                            },
+                            "y": {
+                                "min": -17,
+                                "max": -10
+                            },
+                            "z": {
+                                "min": 1920,
+                                "max": 1928
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "berryoverhang": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -598,
+                                "max": -579
+                            },
+                            "y": {
+                                "min": -18,
+                                "max": -8
+                            },
+                            "z": {
+                                "min": 1913,
+                                "max": 1928
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "doublefloor": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "location": {
+                        "position": {
+                            "x": {
+                                "min": -598,
+                                "max": -576
+                            },
+                            "y": {
+                                "min": -25,
+                                "max": -2
+                            },
+                            "z": {
+                                "min": 1879,
+                                "max": 1913
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "requirements": [
+        [
+            "sideentrance",
+            "sideentrancealcove",
+            "sideentranceabove",
+            "llcart",
+            "mainrightvert",
+            "mainleftvert",
+            "fireentrancealcove",
+            "berryoverhang",
+            "doublefloor"
+        ]
+    ],
+    "rewards": {
+        "function": "decked_out_archipelago:adv/in_3_cr"
+    }
+}
